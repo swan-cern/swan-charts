@@ -6,6 +6,8 @@
 #
 cvmfs-csi:
   enabled: true
+  # CAPI clusters: set `enabled` to false and `managedAddon` to true when cvmfs-csi is deployed as a Managed Addon.
+  managedAddon: false
   automountHostPath: /var/cvmfs
   automountStorageClass:
     create: true
@@ -18,6 +20,8 @@ cvmfs-csi:
 #
 eosxd-csi:
   enabled:  &eosEnabled true
+  # CAPI clusters: set `enabled` to false and `managedAddon` to true when eosxd-csi is deployed as a Managed Addon.
+  managedAddon: false
   automountHostPath: /var/eos
   commonStorageClass:
     enabled: true

@@ -1,4 +1,4 @@
-{{- if (index .Values "cvmfs-csi" "enabled") }}
+{{- if or (index .Values "cvmfs-csi" "enabled") (index .Values "cvmfs-csi" "managedAddon") }}
 apiVersion: v1
 kind: PersistentVolumeClaim
 metadata:
