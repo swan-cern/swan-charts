@@ -1,4 +1,4 @@
-{{- if (index .Values "eosxd-csi" "enabled") }}
+{{- if or (index .Values "eosxd-csi" "enabled") (index .Values "eosxd-csi" "managedAddon") }}
 apiVersion: v1
 kind: PersistentVolumeClaim
 metadata:
