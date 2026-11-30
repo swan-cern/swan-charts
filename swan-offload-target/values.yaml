@@ -1,6 +1,8 @@
 offloadedNamespace: swan
 
 cvmfs-csi:
+  # CAPI clusters: set `enabled` to false and `managedAddon` to true when cvmfs-csi is deployed as a Managed Addon.
+  managedAddon: false
   extraConfigMaps:
     cvmfs-csi-default-local:
       default.local: |
@@ -18,6 +20,8 @@ cvmfs-csi:
         repository: registry.cern.ch/registry.k8s.io/sig-storage/csi-provisioner
 
 eosxd-csi:
+  # CAPI clusters: set `enabled` to false and `managedAddon` to true when eosxd-csi is deployed as a Managed Addon.
+  managedAddon: false
   automountDaemonUnmountTimeout: 1800
   nodeplugin:
     registrar:

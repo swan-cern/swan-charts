@@ -1,6 +1,6 @@
 # Liqo does not create the EOS/CVMFS PVCs so we need to create them manually.
 # These are identical to the `swan` chart definitions
-{{- if (index .Values "cvmfs-csi" "enabled") }}
+{{- if or (index .Values "cvmfs-csi" "enabled") (index .Values "cvmfs-csi" "managedAddon") }}
 apiVersion: v1
 kind: PersistentVolumeClaim
 metadata:
@@ -16,7 +16,7 @@ spec:
       storage: 1
   storageClassName: cvmfs
 {{- end }}
-{{- if (index .Values "eosxd-csi" "enabled") }}
+{{- if or (index .Values "eosxd-csi" "enabled") (index .Values "eosxd-csi" "managedAddon") }}
 ---
 apiVersion: v1
 kind: PersistentVolumeClaim
