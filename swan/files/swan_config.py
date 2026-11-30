@@ -4,7 +4,7 @@ from kubernetes_asyncio.client.models import (
     V1Volume,
     V1VolumeMount,
 )
-from swanspawner.podhookhandler import SwanLabelPodHookHandler
+from swanhub.spawner.podhookhandler import SwanLabelPodHookHandler
 
 
 # https://jupyterhub-kubespawner.readthedocs.io/en/latest/spawner.html
@@ -14,7 +14,7 @@ from swanspawner.podhookhandler import SwanLabelPodHookHandler
 def swan_pod_hook(spawner, pod):
     """
     :param spawner: Swan Kubernetes Spawner
-    :type spawner: swanspawner.swankubespawner.SwanKubeSpawner
+    :type spawner: swanhub.spawner.swankubespawner.SwanKubeSpawner
     :param pod: default pod definition set by jupyterhub
     :type pod: V1Pod
 

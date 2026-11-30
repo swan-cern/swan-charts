@@ -1,6 +1,6 @@
 import os
 
-from swanspawner.podhookhandler import SwanSparkCondorPodHookHandler
+from swanhub.spawner.podhookhandler import SwanSparkCondorPodHookHandler
 
 
 # https://jupyterhub-kubespawner.readthedocs.io/en/latest/spawner.html
@@ -10,7 +10,7 @@ from swanspawner.podhookhandler import SwanSparkCondorPodHookHandler
 async def swan_pod_hook_prod(spawner, pod):
     """
     :param spawner: Swan Kubernetes Spawner
-    :type spawner: swanspawner.swankubespawner.SwanKubeSpawner
+    :type spawner: swanhub.spawner.swankubespawner.SwanKubeSpawner
     :param pod: default pod definition set by jupyterhub
     :type pod: V1Pod
 
