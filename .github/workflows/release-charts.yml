@@ -109,6 +109,10 @@ jobs:
     needs: [tag_swan]
     runs-on: ubuntu-latest
     environment: bump-dependency
+    # Do not run at the same time as a tag-chart workflow to prevent git conflicts
+    concurrency:
+      group: tag-chart
+      queue: max
     permissions:
       contents: write  # Needs to commit and push the dependency bump
     steps:
