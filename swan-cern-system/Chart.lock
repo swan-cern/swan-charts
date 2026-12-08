@@ -7,6 +7,6 @@ dependencies:
   version: 3.5.0
 - name: kafka-streams-apps
   repository: oci://registry.cern.ch/swan/charts
-  version: 0.0.5
-digest: sha256:1469c0ae81928ca48b1b2abbcf592b1caa09b21fa693e9f8aa1075026df2c9d9
-generated: "2026-08-25T15:11:29.949178611+02:00"
+  version: 0.0.6
+digest: sha256:dd3f6e85fa77266fa5f11f0552cfeaea6ce40317a15587037da2c534c07e6e66
+generated: "2026-12-08T08:33:10.737823146+01:00"
