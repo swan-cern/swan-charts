@@ -1,6 +1,6 @@
 dependencies:
 - name: swan
   repository: oci://registry.cern.ch/swan/charts
-  version: 2.3.88
-digest: sha256:91486888a1ee0ee6ec47e49a32e09076092b0517613004f90f30e3ab035c187f
-generated: "2026-12-02T14:28:43.47713809Z"
+  version: 2.3.89
+digest: sha256:fb1a48c198ead36eed31811d170b3417a42eb4edf0198ee7a119ceadcd6135b0
+generated: "2026-12-08T15:10:16.334079847Z"
