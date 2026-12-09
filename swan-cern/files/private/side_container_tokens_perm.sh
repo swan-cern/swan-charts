@@ -27,13 +27,6 @@ if [[ ! -f "/srv/side-container/eos/krb5cc" ]]; then
     exit 1
 fi
 
-if [[ -f "/srv/side-container/hadoop/k8s-user.config" ]]; then
-    echo "add k8s-user.config to user container"
-    copy_token_to_notebook /srv/side-container/hadoop/k8s-user.config /srv/notebook/tokens/k8s-user.config
-else
-    echo "k8s-user.config not required, skipping"
-fi
-
 echo "start refreshing EOS kerberos tickets in user container"
 copy_token_to_notebook /srv/side-container/eos/krb5cc /srv/notebook/tokens/krb5cc
 copy_token_to_notebook /srv/side-container/eos/krb5cc /srv/notebook/tokens/writable/krb5cc_nb_term
