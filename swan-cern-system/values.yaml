@@ -234,4 +234,10 @@ kafka-streams-apps:
 # clusters. Magnum does not use this. After every change, the corresponding addon application must
 # be hard-refreshed and synced in Argo. See
 # https://kubernetes.docs.cern.ch/docs/automation/addons/#configuring-addons
-managedAddons: {}
+managedAddons:
+  ingress-nginx:
+    controller:
+      config:
+        # Mitigation for the NGINX HTTP/2 remote code execution vulnerabilities, see
+        # https://kubernetes.docs.cern.ch/docs/operations/vulnerabilities/
+        use-http2: "false"
