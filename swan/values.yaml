@@ -49,6 +49,7 @@ eosxd-csi:
     provisioner:
       resources:
         limits: null
+  reconcileMountsFrequency: 10s
   extraConfigMaps:
     eos-csi-dir-etc-auto-master-d:
       # Disable /eos/user and /eos/project mounts as they are handled in the main /eos/ mount
