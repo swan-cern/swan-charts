@@ -42,7 +42,16 @@ cern-it-monitoring-kubernetes:
           regex: DCGM.*
           targetLabel: monit_shared
           replacement: kops-gpu-lts
-            
+    kubeState:
+      serviceMonitor:
+        metricRelabelings:
+          # Managed addons (security, ssh-oidc) create a lot of pause containers that do nothing after init, no point in monitoring them
+          - sourceLabels:
+            - exported_namespace
+            - exported_container
+            regex: security|kube-system;pause|sleep
+            action: drop
+
   logs:
     enabled: true
     collectedNamespaces: []
